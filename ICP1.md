@@ -43,7 +43,7 @@ File consists of the details of the repository.
 
 created a wiki page to show the work done for ICP1 as a documentation with all the screenshots.
 
-[https://github.com/Pranathi-07/WebMobile_spring2021/wiki/ICP1](wiki)
+[wiki_ICP1](https://github.com/Pranathi-07/WebMobile_spring2021/wiki/ICP1)
 
 7.Creating a branch for your repo and make a pull request
 
